@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nmh FF Tonamant</string>
+    <string name="firebase_web_api_key" translatable="false">AIzaSyChPtpbXDLkBalyyH8WngLE1vwHUjW_Wg0</string>
+    <string name="firebase_rtdb_url" translatable="false">https://nmh-esports-default-rtdb.firebaseio.com</string>
+</resources>
